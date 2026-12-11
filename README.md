@@ -12,16 +12,16 @@
 
 | 在聊天框输入 | 用途 |
 | --- | --- |
-| `/反重力 帮我看看这个视频`，并附上 MP4 | 把原附件发给 Antigravity，取回它看到的画面 |
-| `/反重力 给这个需求独立出一份方案` | 把需求、约束和验收标准交给第二个助手独立分析 |
-| `/GPT 审一下刚才的改动` | 让已配置的 Codex 成员读取改动并给出审查意见 |
+| `#反重力 帮我看看这个视频`，并附上 MP4 | 把原附件发给 Antigravity，取回它看到的画面 |
+| `#反重力 给这个需求独立出一份方案` | 把需求、约束和验收标准交给第二个助手独立分析 |
+| `#GPT 审一下刚才的改动` | 让已配置的 Codex 成员读取改动并给出审查意见 |
 | `打开 AI-Buddy 原话回复` | 之后直接转发助手的最终答复，可随时关闭以恢复总结 |
 
 附件转发需要主助手能取得原文件路径，图片和视频合计上限为每次 64 MiB。当前改版在 macOS 上实际验证了 Codex 调用 Antigravity 并识别 PNG 与 MP4。完整操作见 [使用说明](ai-buddy/README.md)。
 
 ## 来源
 
-AI-Buddy 基于数字生命卡兹克的 [agent-cast](https://github.com/KKKKhazix/khazix-skills/tree/d7d6b2b20e6372e9be012d57897b7113d49b4f96/agent-cast) 改造。沿用其本地命令行调度、ACP 接入和五种协作场景，增加了通用 `/助手名` 点名、缺少命令行时询问安装、媒体附件转发和原话回复开关。项目保留原作者版权声明，采用 [MIT License](LICENSE)。
+AI-Buddy 基于数字生命卡兹克的 [agent-cast](https://github.com/KKKKhazix/khazix-skills/tree/d7d6b2b20e6372e9be012d57897b7113d49b4f96/agent-cast) 改造。沿用其本地命令行调度、ACP 接入和五种协作场景，增加了通用 `#助手名` 点名、缺少命令行时询问安装、媒体附件转发和原话回复开关。项目保留原作者版权声明，采用 [MIT License](LICENSE)。
 
 ## 本地检查
 

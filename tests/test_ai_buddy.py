@@ -295,13 +295,13 @@ class CliIntegrationTests(unittest.TestCase):
         with self.assertRaises(cast.Fail):
             cast.media_blocks([str(self.root / "missing.mp4")], {"embeddedContext": True})
 
-    def test_resolve_slash_names(self) -> None:
+    def test_resolve_hash_names(self) -> None:
         self.write_config({"members": {"my-agent": {"kind": "acp", "cmd": ["my-agent"], "short": "GPT"}}, "tested": {}, "scenes": {}})
-        for query, target in [("/反重力", "antigravity"), ("/GEMINI", "gemini"), ("/My-Agent", "my-agent")]:
+        for query, target in [("#反重力", "antigravity"), ("#GEMINI", "gemini"), ("#My-Agent", "my-agent")]:
             result = self.run_cast("resolve", query)
             self.assertEqual(result.stdout.strip(), target, result.stderr)
-        self.assertIn("同名", self.run_cast("resolve", "/GPT").stderr)
-        self.assertIn("未识别", self.run_cast("resolve", "/missing-agent").stderr)
+        self.assertIn("同名", self.run_cast("resolve", "#GPT").stderr)
+        self.assertIn("未识别", self.run_cast("resolve", "#missing-agent").stderr)
 
     def test_missing_requested_cli_asks_before_installing(self) -> None:
         args = ("run", "ask", str(self.repo), "测试", "--to", "minimax")

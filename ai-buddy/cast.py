@@ -1648,9 +1648,9 @@ def show(args: list[str]) -> None:
         for line in say_lines:
             print(line)
     print("点名找谁、或者同时叫两个模型一起看都行；没点名就按上面的默认安排来。")
-    print("当然，你也可以通过“/助手名 任务”的方式直接找其他 Agent 对话，例如：")
-    print("- “/反重力 我想发布一个 GPT-6.3 Astra 评测的抖音视频，应该从哪个角度切入？”")
-    print("- “/WorkBuddy 我下周要进行年终汇报，以上是我的汇报材料，我应该怎么梳理我的汇报框架？”")
+    print("当然，你也可以通过“#助手名 任务”的方式直接找其他 Agent 对话，例如：")
+    print("- “#反重力 我想发布一个 GPT-6.3 Astra 评测的抖音视频，应该从哪个角度切入？”")
+    print("- “#WorkBuddy 我下周要进行年终汇报，以上是我的汇报材料，我应该怎么梳理我的汇报框架？”")
     print("默认设置随时都能调，比如换默认模型、改思考深度，也可以按自己的习惯自定义新场景。如果你有自己写的或惯用的 Agent，也很方便接进来做二次开发。")
     print("玩得开心！")
 
@@ -2115,7 +2115,7 @@ def verbatim(args: list[str]) -> None:
 def resolve(args: list[str]) -> None:
     if len(args) != 1:
         raise Fail("用法：resolve <助手名>", 1)
-    query = args[0].strip().lstrip("/").casefold()
+    query = args[0].strip().removeprefix("#").casefold()
     members = load(required=False)["members"]
     aliases: dict[str, set[str]] = {}
     for spec in load_agents_registry():
