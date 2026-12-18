@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="44" viewBox="0 0 164 44" role="img" aria-labelledby="label">
+  <title id="label">直接下载 AI-Buddy ZIP 压缩包</title>
+  <rect x=".5" y=".5" width="163" height="43" rx="8" fill="#16763a" stroke="#10602e"/>
+  <path d="M28 12v13m-6-6 6 6 6-6m-15 7v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="28" fill="#fff" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="600">直接下载 ZIP</text>
+</svg>

@@ -2,11 +2,34 @@
 
 在 Codex 当前对话里点名另一个 AI 助手。主助手整理任务和必要背景，通过本机命令行发给对方，再把回复带回来。
 
+[![直接下载 AI-Buddy ZIP 压缩包](.github/download-zip.svg)](https://github.com/Mrliangbing/AI-Buddy/archive/refs/heads/main.zip)
+
+## 一句话安装
+
+把下面这段话发给 Codex，让它从 [GitHub](https://github.com/Mrliangbing/AI-Buddy/tree/main/ai-buddy) 安装 AI-Buddy。
+
+```text
+帮我安装这个 AI-Buddy Skill。
+https://github.com/Mrliangbing/AI-Buddy/tree/main/ai-buddy
+```
+
+## 用 ZIP 安装（备用）
+
+如果 AI 提示「GitHub 页面返回了错误」或读不到链接，可以让 Codex 从本地安装。
+
+1. 在使用 Codex 的电脑上[下载 ZIP 压缩包](https://github.com/Mrliangbing/AI-Buddy/archive/refs/heads/main.zip)并解压。
+2. 用 Codex 打开解压后的 `AI-Buddy-main` 文件夹，里面有一个 `ai-buddy` 文件夹。
+3. 在这个项目里新建对话，把下面这段话发给 Codex。
+
+```text
+请从本地安装 AI-Buddy，无需访问 GitHub。
+把 ./ai-buddy 整个文件夹复制到 Codex 的个人技能目录。
+安装后，检查文件夹里是否有 SKILL.md 和 cast.py。
+```
+
 ## 在 Codex 里使用
 
-将下面这句话发给 Codex：
-
-> 帮我安装这个 Skill：https://github.com/Mrliangbing/AI-Buddy/tree/main/ai-buddy
+安装完成后，新开一个对话，输入 `AI-Buddy 能调用哪些助手？` 查看可用的助手。
 
 需要 Python 3.9 或更高版本，以及你想调用的助手的命令行程序和有效账号。首次运行会扫描本机工具。如果没找到点名工具的命令行入口，主助手会先询问是否安装。
 
